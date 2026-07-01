@@ -47,9 +47,9 @@ return {
     "folke/which-key.nvim",
     opts = {
       spec = {
-        -- Add new buffer binding under Buffer group
+        -- Add new buffer bindings under Buffer group
         { "<leader>bn", "<cmd>enew<cr>", desc = "New Buffer" },
-
+        { "<leader>by", "<cmd>%y<cr>", desc = "Yank Buffer" },
         --Lazy group under <leader>l
         { "<leader>lr", "<cmd>LazyRoot<cr>", desc = "Lazy Root" },
         { "<leader>ll", "<cmd>Lazy<cr>", desc = "Lazy" },
