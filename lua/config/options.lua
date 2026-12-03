@@ -3,6 +3,14 @@
 -- Add any additional options here
 -- Misc settings
 
+-- VS Code's config files (launch.json, settings.json, tasks.json, ...) allow
+-- comments and trailing commas, so open them as JSON with Comments
+vim.filetype.add({
+  pattern = {
+    [".*/%.vscode/.*%.json"] = "jsonc",
+  },
+})
+
 --- When performing diffs, split windows vertically (as opposed to default which is horizontally
 vim.opt.diffopt:append("vertical")
 
